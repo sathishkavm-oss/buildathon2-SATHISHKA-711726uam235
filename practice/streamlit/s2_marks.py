@@ -20,7 +20,7 @@ maths = col1.number_input("Maths", min_value=0, max_value=100, value=80)
 
 # TODO 1: make two more number inputs: physics in col2, chemistry in col3.
 #   Hint: copy the maths line above, then change the variable name, the column and the label.
-
+Physics = col2.number_input("Physics,min_value=0") 
 # TODO 2: calculate the average of the three marks.
 #   Hint: add the three variables together, then divide by 3. Store it in a variable called average.
 
